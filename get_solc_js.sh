@@ -4,7 +4,7 @@
 
 CURRENT_DIR=$(pwd)
 # if before build, target dir is [src/main/resources/static/static/js]
-OUTPUT_DIR="static/static/js"
+OUTPUT_DIR="web/static/js"
 
 
 ####### 参数解析 #######
